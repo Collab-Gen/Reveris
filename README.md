@@ -14,6 +14,7 @@ Zhejiang University, Hangzhou, China
 <a href="https://arxiv.org/abs/2612.30295"><img src="https://img.shields.io/badge/arXiv-2612.30295-b31b1b" alt="Paper on arXiv"></a>
 <a href="https://reveris123.github.io/reveris/"><img src="https://img.shields.io/badge/Project-Video%20Demos-16856b" alt="Project page and videos"></a>
 <a href="https://huggingface.co/USERNAME/Reveris" title="Placeholder for the Stage IV weights"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Weights-Coming%20Soon-f5c344" alt="Hugging Face weights coming soon"></a>
+<a href="https://modelscope.cn/models/inLine013/Reveris" title="Reveris weights on ModelScope"><img src="https://img.shields.io/badge/ModelScope-Weights-624aff" alt="ModelScope Weights"></a>
 
 [Installation](#installation) &nbsp;·&nbsp; [Inference](#inference) &nbsp;·&nbsp; **[Training commands](#training)**
 
